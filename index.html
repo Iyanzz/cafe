@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Nama Cafe] — Specialty Coffee & Brunch</title>
+  <meta name="description" content="Crafted With Passion — Specialty Coffee & Brunch. Reservasi meja dan lihat menu lengkap kami." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">[Nama Cafe]</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservasi">Reservasi</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-toggle" aria-label="Keranjang pesanan">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <a href="#reservasi" class="btn btn-primary nav-cta">Reservasi Meja</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <img
+        src="https://sspark.genspark.ai/cfimages?u1=BHb2Ccgk3xViMI8MOeu0W89jjdfmXwrGMq%2BJnEk5TMo%2FFKAI67NiTiGJ8IZkUk1B7lfnUx0E8m0AUPwP%2BehoLV3Jk0B0wVDL55r%2Bh80PGeHY%2FP7FxJ2iGlLm1LOjTGXDYW81ZvjGnv8Ij%2BJ8DuI%2BiJoJHWWFCbnXLt%2FhUsOvvVSpH0h%2BXTc%3D&u2=ztutmoF8MyqCTToH&width=2560"
+        alt="Interior cafe dengan cahaya alami dan tanaman hijau"
+        class="hero-img"
+        loading="eager"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-pretitle">Specialty Coffee & Brunch</p>
+      <h1 class="hero-title">Crafted<br /><em>With Passion</em></h1>
+      <p class="hero-subtitle">Setiap cangkir adalah cerita — dari biji pilihan, tangan terlatih,<br class="d-none-sm" /> dan ruang yang mengundangmu untuk tinggal lebih lama.</p>
+      <div class="hero-cta">
+        <a href="#reservasi" class="btn btn-primary btn-lg">
+          <i class="fas fa-calendar-alt"></i> Reservasi Meja
+        </a>
+        <a href="#menu" class="btn btn-outline-light btn-lg">
+          <i class="fas fa-utensils"></i> Lihat Menu
+        </a>
+      </div>
+      <div class="hero-meta">
+        <span><i class="fas fa-clock"></i> Buka Setiap Hari, 12.00 – 00.00</span>
+        <span class="hero-meta-divider">·</span>
+        <span><i class="fas fa-map-marker-alt"></i> [Alamat Cafe]</span>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll" aria-label="Scroll ke bawah">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">Tentang Kami</p>
+          <h2 class="section-title">Bukan Sekadar Kopi.<br /><em>Sebuah Pengalaman.</em></h2>
+          <p class="about-desc">Kami percaya specialty coffee bukan tentang kecepatan — melainkan tentang <strong>proses yang dihormati</strong>. Dari pemilihan single-origin bean yang teliti, proses roasting yang tepat, hingga teknik brewing yang konsisten: setiap detail membentuk karakter rasa yang kamu temukan di setiap tegukan.</p>
+          <p class="about-desc">Ruang kami dirancang sebagai <em>third place</em> — bukan kantor, bukan rumah, tapi ruang di antaranya. Tempat kerja produktif, percakapan santai, atau sekadar menikmati waktu sendiri dengan sepiring brunch yang dimasak fresh.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fas fa-seedling"></i></div>
+              <div>
+                <strong>Single-Origin Beans</strong>
+                <p>Biji kopi pilihan dari petani lokal terpercaya, roasted fresh mingguan.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fas fa-fire-alt"></i></div>
+              <div>
+                <strong>Precision Brewing</strong>
+                <p>Setiap metode — espresso, pour-over, hingga cold brew — dengan standar terukur.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fas fa-leaf"></i></div>
+              <div>
+                <strong>Fresh Brunch Kitchen</strong>
+                <p>Menu dapur dibuat segar setiap hari, bahan lokal, plating yang menyenangkan mata.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-gallery">
+          <div class="gallery-grid" id="gallery-grid">
+            <div class="gallery-item gallery-main" data-src="https://sspark.genspark.ai/cfimages?u1=BHb2Ccgk3xViMI8MOeu0W89jjdfmXwrGMq%2BJnEk5TMo%2FFKAI67NiTiGJ8IZkUk1B7lfnUx0E8m0AUPwP%2BehoLV3Jk0B0wVDL55r%2Bh80PGeHY%2FP7FxJ2iGlLm1LOjTGXDYW81ZvjGnv8Ij%2BJ8DuI%2BiJoJHWWFCbnXLt%2FhUsOvvVSpH0h%2BXTc%3D&u2=ztutmoF8MyqCTToH&width=2560" data-caption="Interior cafe dengan atmosfer alami">
+              <img src="https://sspark.genspark.ai/cfimages?u1=BHb2Ccgk3xViMI8MOeu0W89jjdfmXwrGMq%2BJnEk5TMo%2FFKAI67NiTiGJ8IZkUk1B7lfnUx0E8m0AUPwP%2BehoLV3Jk0B0wVDL55r%2Bh80PGeHY%2FP7FxJ2iGlLm1LOjTGXDYW81ZvjGnv8Ij%2BJ8DuI%2BiJoJHWWFCbnXLt%2FhUsOvvVSpH0h%2BXTc%3D&u2=ztutmoF8MyqCTToH&width=2560" alt="Interior cafe" loading="lazy" />
+              <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item" data-src="https://sspark.genspark.ai/cfimages?u1=l06AZOlUg2vKdCsgEOsEnhY8lqAu24XteNjzDh9rpI8wRkt7B6%2FCcjUSXHZQgga3YYlo1ZB2AM124B2QEepw3cny%2FHVDahTquhBRc9%2FI2XqQqe0N1TuBuGY2M4UV8JoRVvlRvXLmv9CF9WvP094sAQ5%2B8n2tyCA%3D&u2=J%2F9RBwCn8ZC3BzSm&width=2560" data-caption="Latte art specialty coffee">
+              <img src="https://sspark.genspark.ai/cfimages?u1=l06AZOlUg2vKdCsgEOsEnhY8lqAu24XteNjzDh9rpI8wRkt7B6%2FCcjUSXHZQgga3YYlo1ZB2AM124B2QEepw3cny%2FHVDahTquhBRc9%2FI2XqQqe0N1TuBuGY2M4UV8JoRVvlRvXLmv9CF9WvP094sAQ5%2B8n2tyCA%3D&u2=J%2F9RBwCn8ZC3BzSm&width=2560" alt="Latte art" loading="lazy" />
+              <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item" data-src="https://sspark.genspark.ai/cfimages?u1=0UL5VzepiN5hOlXwVluxLQZiXNY2vGZKNkuvlAhlaLHcBSzeARAPWWuahrgbnp7DYVSD3klWVJ3lmC9VORtJNGEnTbiqoZS1HTrku2ar7hr2a5387Hb1Dz5O4hBRbFbRJ0gQ%2BrAys2wbbT56dJLTJr6Xw%2BWJ22apWynhc7plFf1%2BWa05oaNs%2FXbZjbOe5qdSDG1hRd8Yu1xXfFM4yR%2BpnHLrKLcabseLdOPvkcM5LOy9Ql7KyzGfSOEEOvUO0FD3hXL4j2yOdhAbxnJXj2zopxgBwjHLe7lChPCBEcw%3D&u2=BV8y4cX6rS72mgXR&width=2560" data-caption="Proses pour-over coffee">
+              <img src="https://sspark.genspark.ai/cfimages?u1=0UL5VzepiN5hOlXwVluxLQZiXNY2vGZKNkuvlAhlaLHcBSzeARAPWWuahrgbnp7DYVSD3klWVJ3lmC9VORtJNGEnTbiqoZS1HTrku2ar7hr2a5387Hb1Dz5O4hBRbFbRJ0gQ%2BrAys2wbbT56dJLTJr6Xw%2BWJ22apWynhc7plFf1%2BWa05oaNs%2FXbZjbOe5qdSDG1hRd8Yu1xXfFM4yR%2BpnHLrKLcabseLdOPvkcM5LOy9Ql7KyzGfSOEEOvUO0FD3hXL4j2yOdhAbxnJXj2zopxgBwjHLe7lChPCBEcw%3D&u2=BV8y4cX6rS72mgXR&width=2560" alt="Pour-over brewing" loading="lazy" />
+              <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item" data-src="https://sspark.genspark.ai/cfimages?u1=L2gXXTlxete258RWt93%2Bg82SqjabkTngcbbDLCs3zHKYxO7LeB7uaLxdVydEYxQ7irfqWveKWUgfxPArZyaU7tBU6I%2BWwQQHDAL2J%2FHWGQDgGIYqRo67PszhWOdfprAUl31JpJCkTwmiqSNHkpcI7APMWDl93hiFcSCSn6XVSxkYeCDTSMCmgJBhh06Jjm13eqBeXQk80PRw2wI76uNw2CfV7m9Fuo69prnFD7EqO4qnkF4m25EoBEsv6t9LMjhRObLaKaFKopZaRqaoYrWPxCm1qGx2KlzBTHX6HaoDFNbMVjh3mSTPOsvNUwXE2GoX5rPegnrrYydUFqrtW%2B2eo1Yt20%2B1zjmHqbCy9T0rlBbYqPhFaZrZ5RE%2FDZFMUqJ2WZsECi0VFXAosv2OkZIHy5EcK5CqL9%2FuOH8z7p3uQl2xkFHThVb4T9ilk71ONQR%2FajpnTcec&u2=eiiplTQ0ChHNeklc&width=2560" data-caption="Brunch plate — avocado toast">
+              <img src="https://sspark.genspark.ai/cfimages?u1=L2gXXTlxete258RWt93%2Bg82SqjabkTngcbbDLCs3zHKYxO7LeB7uaLxdVydEYxQ7irfqWveKWUgfxPArZyaU7tBU6I%2BWwQQHDAL2J%2FHWGQDgGIYqRo67PszhWOdfprAUl31JpJCkTwmiqSNHkpcI7APMWDl93hiFcSCSn6XVSxkYeCDTSMCmgJBhh06Jjm13eqBeXQk80PRw2wI76uNw2CfV7m9Fuo69prnFD7EqO4qnkF4m25EoBEsv6t9LMjhRObLaKaFKopZaRqaoYrWPxCm1qGx2KlzBTHX6HaoDFNbMVjh3mSTPOsvNUwXE2GoX5rPegnrrYydUFqrtW%2B2eo1Yt20%2B1zjmHqbCy9T0rlBbYqPhFaZrZ5RE%2FDZFMUqJ2WZsECi0VFXAosv2OkZIHy5EcK5CqL9%2FuOH8z7p3uQl2xkFHThVb4T9ilk71ONQR%2FajpnTcec&u2=eiiplTQ0ChHNeklc&width=2560" alt="Avocado toast brunch" loading="lazy" />
+              <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section id="menu" class="menu section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Menu Kami</p>
+        <h2 class="section-title">Temukan Favorit<br /><em>Kamu</em></h2>
+        <p class="section-subtitle">Setiap item dikurasi dengan cermat — dari bahan-bahan terbaik hingga presentasi yang memanjakan.</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs" role="tablist">
+        <button class="tab-btn active" data-cat="coffee" role="tab" aria-selected="true">
+          <i class="fas fa-coffee"></i> Coffee
+        </button>
+        <button class="tab-btn" data-cat="non-coffee" role="tab" aria-selected="false">
+          <i class="fas fa-mug-hot"></i> Non-Coffee
+        </button>
+        <button class="tab-btn" data-cat="brunch" role="tab" aria-selected="false">
+          <i class="fas fa-egg"></i> Brunch/Main
+        </button>
+        <button class="tab-btn" data-cat="pastry" role="tab" aria-selected="false">
+          <i class="fas fa-bread-slice"></i> Pastry & Snack
+        </button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menu-grid">
+        <!-- Items injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CART SIDEBAR ========== -->
+  <aside class="cart-sidebar" id="cart-sidebar" aria-label="Keranjang pesanan">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag"></i> Estimasi Pesanan</h3>
+      <button class="cart-close" id="cart-close" aria-label="Tutup keranjang"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-body" id="cart-body">
+      <p class="cart-empty">Belum ada pesanan ditambahkan.</p>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none;">
+      <div class="cart-total-row">
+        <span>Total Estimasi</span>
+        <strong id="cart-total">Rp 0</strong>
+      </div>
+      <a href="#reservasi" class="btn btn-primary btn-block" id="cart-to-reservation">
+        <i class="fas fa-calendar-check"></i> Lanjut Reservasi
+      </a>
+      <button class="btn btn-ghost btn-block" id="cart-clear">Kosongkan</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cart-overlay"></div>
+
+  <!-- ========== RESERVASI ========== -->
+  <section id="reservasi" class="reservasi section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Reservasi Meja</p>
+        <h2 class="section-title">Siapkan Kursimu,<br /><em>Kami Siapkan Pengalamannya.</em></h2>
+        <p class="section-subtitle">Isi form di bawah — pesan akan dikirim langsung ke WhatsApp kami untuk konfirmasi cepat.</p>
+      </div>
+
+      <div class="reservasi-grid">
+        <!-- Form -->
+        <div class="reservasi-form-card">
+          <form id="reservasi-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-nama">Nama Lengkap <span class="required">*</span></label>
+                <input type="text" id="res-nama" placeholder="e.g. Budi Santoso" required />
+                <span class="form-error" id="err-nama"></span>
+              </div>
+              <div class="form-group">
+                <label for="res-hp">No. HP <span class="required">*</span></label>
+                <input type="tel" id="res-hp" placeholder="08xxxxxxxxxx" required />
+                <span class="form-error" id="err-hp"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-tanggal">Tanggal <span class="required">*</span></label>
+                <input type="date" id="res-tanggal" required />
+                <span class="form-error" id="err-tanggal"></span>
+              </div>
+              <div class="form-group">
+                <label for="res-jam">Jam <span class="required">*</span></label>
+                <select id="res-jam" required>
+                  <option value="">Pilih jam...</option>
+                  <option>12:00</option><option>12:30</option>
+                  <option>13:00</option><option>13:30</option>
+                  <option>14:00</option><option>14:30</option>
+                  <option>15:00</option><option>15:30</option>
+                  <option>16:00</option><option>16:30</option>
+                  <option>17:00</option><option>17:30</option>
+                  <option>18:00</option><option>18:30</option>
+                  <option>19:00</option><option>19:30</option>
+                  <option>20:00</option><option>20:30</option>
+                  <option>21:00</option><option>21:30</option>
+                  <option>22:00</option><option>22:30</option>
+                  <option>23:00</option><option>23:30</option>
+                </select>
+                <span class="form-error" id="err-jam"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-orang">Jumlah Orang <span class="required">*</span></label>
+                <select id="res-orang" required>
+                  <option value="">Pilih jumlah...</option>
+                  <option value="1">1 orang</option>
+                  <option value="2">2 orang</option>
+                  <option value="3">3 orang</option>
+                  <option value="4">4 orang</option>
+                  <option value="5">5 orang</option>
+                  <option value="6">6 orang</option>
+                  <option value="7">7 orang</option>
+                  <option value="8">8+ orang (hubungi langsung)</option>
+                </select>
+                <span class="form-error" id="err-orang"></span>
+              </div>
+              <div class="form-group">
+                <label for="res-area">Area / Preferensi Duduk</label>
+                <select id="res-area">
+                  <option value="">Tidak ada preferensi</option>
+                  <option value="Indoor – Main Hall">Indoor – Main Hall</option>
+                  <option value="Indoor – Corner Seat">Indoor – Corner Seat</option>
+                  <option value="Outdoor – Teras">Outdoor – Teras</option>
+                  <option value="Private Area">Private Area (tergantung ketersediaan)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="res-catatan">Catatan / Permintaan Khusus</label>
+              <textarea id="res-catatan" rows="3" placeholder="e.g. Ulang tahun, alergi makanan, kebutuhan khusus..."></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                <i class="fab fa-whatsapp"></i> Reservasi via WhatsApp
+              </button>
+              <p class="form-note"><i class="fas fa-info-circle"></i> Pesan otomatis akan terbuka di WhatsApp untuk konfirmasi dari tim kami.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Summary -->
+        <div class="reservasi-summary">
+          <div class="summary-card">
+            <h4><i class="fas fa-receipt"></i> Ringkasan Pesanan</h4>
+            <div id="summary-items">
+              <p class="summary-empty">Belum ada menu dipilih.<br /><small>Pilih menu dari katalog untuk estimasi harga.</small></p>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-total-row" id="summary-total-row" style="display:none;">
+              <span>Total Estimasi</span>
+              <strong id="summary-total">Rp 0</strong>
+            </div>
+            <a href="#menu" class="btn btn-outline btn-block" style="margin-top:12px;">
+              <i class="fas fa-plus"></i> Tambah dari Menu
+            </a>
+          </div>
+          <div class="info-card">
+            <h4><i class="fas fa-info-circle"></i> Info Reservasi</h4>
+            <ul class="info-list">
+              <li><i class="fas fa-check-circle"></i> Reservasi dikonfirmasi via WhatsApp</li>
+              <li><i class="fas fa-check-circle"></i> Meja tersedia maks. 15 menit setelah jam reservasi</li>
+              <li><i class="fas fa-check-circle"></i> Pembatalan harap info H-1 sebelumnya</li>
+              <li><i class="fas fa-check-circle"></i> Kelompok 8+ orang, hubungi langsung</li>
+              <li><i class="fas fa-clock"></i> Jam operasional: 12.00 – 00.00 setiap hari</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LOKASI & KONTAK ========== -->
+  <section id="lokasi" class="lokasi section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Temukan Kami</p>
+        <h2 class="section-title">Lokasi &amp; <em>Kontak</em></h2>
+      </div>
+      <div class="lokasi-grid">
+        <!-- Map Embed -->
+        <div class="map-wrapper">
+          <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <p>Google Maps</p>
+            <small>[Alamat lengkap cafe akan ditampilkan di sini]</small>
+            <!-- Ganti src iframe di bawah dengan embed URL Google Maps asli -->
+            <div class="map-embed-note">
+              <code>Embed Google Maps di sini</code>
+            </div>
+          </div>
+          <!-- Uncomment dan ganti URL di bawah dengan Google Maps embed nyata:
+          <iframe
+            src="https://www.google.com/maps/embed?pb=..."
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+          -->
+        </div>
+
+        <!-- Kontak Info -->
+        <div class="kontak-cards">
+          <div class="kontak-card">
+            <div class="kontak-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Alamat</strong>
+              <p>[Nama Jalan, No., Kelurahan]<br />[Kota, Kode Pos]</p>
+            </div>
+          </div>
+          <div class="kontak-card">
+            <div class="kontak-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>Jam Operasional</strong>
+              <p>Senin – Minggu<br />12.00 – 00.00 WIB</p>
+            </div>
+          </div>
+          <div class="kontak-card kontak-wa">
+            <div class="kontak-icon wa-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p>[Nomor WA]</p>
+              <a href="https://wa.me/628XXXXXXXXXX" target="_blank" rel="noopener" class="btn btn-wa btn-sm">
+                <i class="fab fa-whatsapp"></i> Chat Sekarang
+              </a>
+            </div>
+          </div>
+          <div class="kontak-card kontak-ig">
+            <div class="kontak-icon ig-icon"><i class="fab fa-instagram"></i></div>
+            <div>
+              <strong>Instagram</strong>
+              <p>@[username_instagram]</p>
+              <a href="https://instagram.com/" target="_blank" rel="noopener" class="btn btn-ig btn-sm">
+                <i class="fab fa-instagram"></i> Follow Kami
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">☕</span>
+            <span>[Nama Cafe]</span>
+          </div>
+          <p class="footer-tagline">Crafted With Passion<br />Specialty Coffee & Brunch</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram" class="social-link ig"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="WhatsApp" class="social-link wa"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TikTok" class="social-link tk"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h5>Navigasi</h5>
+          <ul>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservasi">Reservasi Meja</a></li>
+            <li><a href="#lokasi">Lokasi</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h5>Jam Buka</h5>
+          <ul>
+            <li><span>Setiap Hari</span><span>12.00 – 00.00</span></li>
+            <li class="hours-note"><i class="fas fa-info-circle"></i> Jam operasional dapat berubah di hari libur nasional.</li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Hubungi Kami</h5>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> [Alamat Cafe]</li>
+            <li><i class="fab fa-whatsapp"></i> [Nomor WA]</li>
+            <li><i class="fab fa-instagram"></i> @[Instagram]</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 [Nama Cafe]. Demo Website — Dibuat untuk keperluan portofolio.</p>
+        <p class="footer-credit">⚡ Crafted with passion &amp; purpose</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto">
+    <button class="lb-close" id="lb-close" aria-label="Tutup"><i class="fas fa-times"></i></button>
+    <button class="lb-prev" id="lb-prev" aria-label="Sebelumnya"><i class="fas fa-chevron-left"></i></button>
+    <button class="lb-next" id="lb-next" aria-label="Berikutnya"><i class="fas fa-chevron-right"></i></button>
+    <div class="lb-content">
+      <img src="" alt="" id="lb-img" />
+      <p class="lb-caption" id="lb-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
